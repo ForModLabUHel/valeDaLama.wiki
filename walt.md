@@ -30,3 +30,7 @@ Here's the list of successes and failures thus far:
         - library(gapminder)
         - library(RgoogleMaps)
         - library(rasterVis)
+
+All those on the "yet to install" list were not known to my Anaconda package manager; this does not mean that they cannot be installed, but i'm afraid that installing them via some other installer at the command-line might mess-up some dependencies in my software stack... So i would ask: 
+1. Are all these essential tools? Is there any other functionally equivalent substitute? and
+2. Is there some alternative way of installing that could mitigate the risk of broken dependencies?
